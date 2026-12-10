@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>BOJ IDE</title>
+<link rel="stylesheet" href="/static/style.css">
+<script>
+  window.MathJax = {
+    tex: { inlineMath: [['$', '$'], ['\\(', '\\)']], displayMath: [['$$', '$$'], ['\\[', '\\]']] },
+    startup: { typeset: false },
+  };
+</script>
+<script defer src="https://cdn.jsdelivr.net/npm/mathjax@3.2.2/es5/tex-chtml.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/monaco-editor/0.52.0/min/vs/loader.min.js"></script>
+</head>
+<body>
+<aside id="sidebar" class="sidebar">
+  <div class="sb-brand">BOJ IDE <span class="lang">PyPy3</span></div>
+  <form id="open-form" class="sb-open">
+    <input id="open-id" type="number" min="1000" placeholder="문제 번호 열기" autocomplete="off">
+  </form>
+  <div id="sb-sites" class="sb-sites">
+    <button data-site="boj" title="백준 사이트를 새 탭으로"><span class="site site-boj">B</span> 백준</button>
+    <button data-site="solved" title="solved.ac 사이트를 새 탭으로"><span class="site site-solved">S</span> solved.ac</button>
+  </div>
+  <nav id="tablist" class="tablist" role="tablist"></nav>
+  <div id="account" class="sb-account"></div>
+</aside>
+<div id="content" class="content"></div>
+
+<div id="overlay" class="overlay" hidden>
+  <div class="ov-bar">
+    <div><b id="ov-title"></b><span id="ov-msg"></span></div>
+    <button id="ov-close">닫기</button>
+  </div>
+  <div id="ov-host" class="ov-host"><p class="muted">페이지를 불러오는 중…</p></div>
+</div>
+
+<div id="tooltip" class="tooltip" hidden></div>
+<div id="modal" class="modal" hidden><div class="modal-box"><div class="modal-head"><b id="modal-title"></b><button id="modal-close">닫기</button></div><pre id="modal-body" class="out"></pre></div></div>
+
+<script src="/static/js/common.js"></script>
+<script src="/static/js/home.js"></script>
+<script src="/static/js/history.js"></script>
+<script src="/static/js/problem.js"></script>
+<script src="/static/js/web.js"></script>
+<script src="/static/js/shell.js"></script>
+</body>
+</html>

@@ -1,0 +1,7 @@
+.venv/
+__pycache__/
+cache/
+runtimes/
+data/
+desktop/node_modules/
+.claude/

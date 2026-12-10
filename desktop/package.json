@@ -1,0 +1,13 @@
+{
+  "name": "boj-ide-desktop",
+  "version": "0.2.0",
+  "private": true,
+  "main": "main.js",
+  "scripts": {
+    "start": "electron .",
+    "selftest": "electron . --selftest"
+  },
+  "devDependencies": {
+    "electron": "45.7.0"
+  }
+}

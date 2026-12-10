@@ -1,0 +1,22 @@
+[project]
+name = "boj-ide"
+version = "0.1.0"
+description = "BOJ (Baekjoon) dedicated IDE: PyPy sandbox, in-window submit, solved.ac rating, study log"
+readme = "README.md"
+authors = [
+    { name = "hansunpark", email = "paulpark1024@gmail.com" }
+]
+requires-python = ">=3.13"
+dependencies = [
+    "beautifulsoup4>=4.15.0",
+    "fastapi>=0.166.0",
+    "httpx>=0.29.0",
+    "uvicorn[standard]>=0.56.0",
+]
+
+[project.scripts]
+boj-ide = "boj_ide:main"
+
+[build-system]
+requires = ["uv_build>=0.13.8,<0.14.0"]
+build-backend = "uv_build"
